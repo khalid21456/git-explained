@@ -15,6 +15,7 @@ import { tags } from './l13-tags'
 import { bisect } from './l14-bisect'
 import { reflog } from './l15-reflog'
 import { internals } from './l16-internals'
+import { workflows } from './l17-workflows'
 
 export const GROUPS: Group[] = ['Foundations', 'Collaboration', 'Power tools', 'Under the hood']
 
@@ -35,4 +36,5 @@ export const LESSONS: Lesson[] = [
   bisect,
   reflog,
   internals,
+  workflows,
 ]
