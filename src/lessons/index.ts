@@ -11,6 +11,7 @@ import { pullRequests } from './l09-pull-requests'
 import { rebase } from './l10-rebase'
 import { stash } from './l11-stash'
 import { cherryPick } from './l12-cherry-pick'
+import { tags } from './l13-tags'
 
 export const GROUPS: Group[] = ['Foundations', 'Collaboration', 'Power tools', 'Under the hood']
 
@@ -27,4 +28,5 @@ export const LESSONS: Lesson[] = [
   rebase,
   stash,
   cherryPick,
+  tags,
 ]
