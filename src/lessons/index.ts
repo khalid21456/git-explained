@@ -12,6 +12,7 @@ import { rebase } from './l10-rebase'
 import { stash } from './l11-stash'
 import { cherryPick } from './l12-cherry-pick'
 import { tags } from './l13-tags'
+import { bisect } from './l14-bisect'
 
 export const GROUPS: Group[] = ['Foundations', 'Collaboration', 'Power tools', 'Under the hood']
 
@@ -29,4 +30,5 @@ export const LESSONS: Lesson[] = [
   stash,
   cherryPick,
   tags,
+  bisect,
 ]
