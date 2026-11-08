@@ -7,6 +7,7 @@ import { merging } from './l05-merging'
 import { conflicts } from './l06-conflicts'
 import { undo } from './l07-undo'
 import { remotes } from './l08-remotes'
+import { pullRequests } from './l09-pull-requests'
 
 export const GROUPS: Group[] = ['Foundations', 'Collaboration', 'Power tools', 'Under the hood']
 
@@ -19,4 +20,5 @@ export const LESSONS: Lesson[] = [
   conflicts,
   undo,
   remotes,
+  pullRequests,
 ]
