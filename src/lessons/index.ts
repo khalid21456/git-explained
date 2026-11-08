@@ -5,6 +5,7 @@ import { commits } from './l03-commits'
 import { branches } from './l04-branches'
 import { merging } from './l05-merging'
 import { conflicts } from './l06-conflicts'
+import { undo } from './l07-undo'
 
 export const GROUPS: Group[] = ['Foundations', 'Collaboration', 'Power tools', 'Under the hood']
 
@@ -15,4 +16,5 @@ export const LESSONS: Lesson[] = [
   branches,
   merging,
   conflicts,
+  undo,
 ]
