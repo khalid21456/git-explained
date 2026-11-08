@@ -10,6 +10,7 @@ import { remotes } from './l08-remotes'
 import { pullRequests } from './l09-pull-requests'
 import { rebase } from './l10-rebase'
 import { stash } from './l11-stash'
+import { cherryPick } from './l12-cherry-pick'
 
 export const GROUPS: Group[] = ['Foundations', 'Collaboration', 'Power tools', 'Under the hood']
 
@@ -25,4 +26,5 @@ export const LESSONS: Lesson[] = [
   pullRequests,
   rebase,
   stash,
+  cherryPick,
 ]
