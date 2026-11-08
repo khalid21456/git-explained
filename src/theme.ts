@@ -1,0 +1,25 @@
+export const C = {
+  bg: '#080616',
+  surface1: '#0D0B1F',
+  surface2: '#131028',
+  surface3: '#1B1734',
+  surface4: '#252043',
+  code: '#0A0819',
+  line: '#2A2449',
+  red: '#E00000',
+  redHover: '#FF2A2A',
+  red08: 'rgba(224, 0, 0, 0.08)',
+  red12: 'rgba(224, 0, 0, 0.12)',
+  red18: 'rgba(224, 0, 0, 0.18)',
+  red25: 'rgba(224, 0, 0, 0.25)',
+  red35: 'rgba(224, 0, 0, 0.35)',
+  text: '#EDEBF7',
+  soft: '#B3AFCB',
+  muted: '#817C9D',
+  dim: '#57527A',
+  green: '#3DD68C',
+  amber: '#F5B544',
+  coral: '#FF8E7F',
+} as const
+
+export type ColorName = keyof typeof C
