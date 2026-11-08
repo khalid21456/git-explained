@@ -14,6 +14,7 @@ import { cherryPick } from './l12-cherry-pick'
 import { tags } from './l13-tags'
 import { bisect } from './l14-bisect'
 import { reflog } from './l15-reflog'
+import { internals } from './l16-internals'
 
 export const GROUPS: Group[] = ['Foundations', 'Collaboration', 'Power tools', 'Under the hood']
 
@@ -33,4 +34,5 @@ export const LESSONS: Lesson[] = [
   tags,
   bisect,
   reflog,
+  internals,
 ]
