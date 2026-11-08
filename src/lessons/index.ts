@@ -3,6 +3,7 @@ import { why } from './l01-why'
 import { areas } from './l02-areas'
 import { commits } from './l03-commits'
 import { branches } from './l04-branches'
+import { merging } from './l05-merging'
 
 export const GROUPS: Group[] = ['Foundations', 'Collaboration', 'Power tools', 'Under the hood']
 
@@ -11,4 +12,5 @@ export const LESSONS: Lesson[] = [
   areas,
   commits,
   branches,
+  merging,
 ]
